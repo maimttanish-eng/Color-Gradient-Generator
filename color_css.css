@@ -3,11 +3,6 @@ body{
     height: 100vh;
     background-image: linear-gradient(
         to right top,
-        /* #4cc85b00,
-        #b02d2d,
-        #228d49,
-        #bbe526,
-        #ac92ed */
         #ed5757,
         #dcbd42
     );
