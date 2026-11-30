@@ -1,0 +1,46 @@
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(
+        to right top,
+        /* #4cc85b00,
+        #b02d2d,
+        #228d49,
+        #bbe526,
+        #ac92ed */
+        #ed5757,
+        #dcbd42
+    );
+}
+button{
+    border: none;
+    border-radius: 30px;
+    padding: 1rem;
+    box-shadow: lightgray 0px 5px 20px 0px;
+    text-align: center;
+}
+
+.main_button{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: left 10rem;
+}
+.container{
+    margin-top: 5rem;
+    box-sizing: border-box;
+    padding: 5rem;
+}
+h2{
+    text-align: center;
+}
+#copy_code{
+    padding: 2rem;
+     text-align: center;
+    box-shadow: lightgray 0px 5px 20px 0px;
+    margin-left: 350px;
+    margin-right: 350px;
+    background-color: lightgray;
+    border-radius: 50px;
+    font-size: larger;
+}
